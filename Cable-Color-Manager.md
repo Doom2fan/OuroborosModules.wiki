@@ -1,0 +1,52 @@
+![An image of Cable Color Manager's panel](https://github.com/Doom2fan/OuroborosModules/blob/master/docs/images/cable_color_manager.png)
+
+## Features
+  * Patch-stored cable colors
+  * Labelling for cable colors
+  * Key mappings for selecting colors
+  * Global storage of multiple different collections
+  * Replacing cable colors while hovering ports
+  * Quick cable color replacement for the entire patch
+  * User selectable default collection when adding to a patch
+
+## Usage
+Colors can be selected by clicking on the colors list on the panel, or through key mappings. There are also key mappings to cycle forwards and backwards through the color list, available in the global settings menu.  
+To modify a color or give it a key mapping, right click its entry in the colors list.
+
+
+## Right click menu options
+  * Replace patch cable colors
+    * Allows for quick replacement of a color for the whole patch
+    * Allows replacing all colors at once
+    * Can randomize color selection from the list
+  * Collections
+    * Allows you to save and recall collections of cable colors.
+    * Option to set your default collection when adding the module to a patch
+    * Reset collections list
+      * Resets your saved collections to the default that comes with the plugin
+  * Add new color
+  * Delete all colors
+
+## Local style options
+  * Emblem location
+    * Overrides the default emblem location option
+
+## Global settings
+  * Visual
+    * Display key mappings
+      * Whether to show key mappings in the colors list
+    * Center emblem
+      * Whether to center the emblem in the module or place it on the bottom
+  * Behaviour
+    * Latch color
+      * When on, keep the last used color selected
+      * When off, rotates through the list of colors
+    * Port hover mode
+      * When on, allows you to change the colors of all cables connected to a port by hovering it and pressing a color's key mapping
+  * Global key mappings
+    * Toggle latch color
+      * Toggles the latch color option
+    * Cycle forwards
+      * Cycles the color selection forwards, wrapping back to the start when reaching the end
+    * Cycle backwards
+      * Cycles the color selection backwards, wrapping back to the end when reaching the start
