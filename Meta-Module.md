@@ -1,4 +1,3 @@
-# Meta Module
 ![An image of Meta Module's panel](https://github.com/Doom2fan/OuroborosModules/blob/master/docs/images/meta_module.png)
 
 ## Features
