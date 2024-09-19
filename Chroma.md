@@ -1,4 +1,4 @@
-![An image of Cable Color Manager's panel](https://github.com/Doom2fan/OuroborosModules/blob/master/docs/images/modules/CableColorModule.png)
+![An image of Chroma's panel](https://github.com/Doom2fan/OuroborosModules/blob/master/docs/images/modules/CableColorModule.png)
 
 ## Features
   * Patch-stored cable colors
