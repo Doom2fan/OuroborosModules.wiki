@@ -1,4 +1,4 @@
-![An image of Meta Module's panel](https://github.com/Doom2fan/OuroborosModules/blob/master/docs/images/modules/MetaModule.png)
+![An image of Meta's panel](https://github.com/Doom2fan/OuroborosModules/blob/master/docs/images/modules/MetaModule.png)
 
 ## Features
   * Cable plug and unplug sounds
