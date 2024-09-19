@@ -9,8 +9,9 @@ Nightly builds are also available [here](https://github.com/Doom2fan/OuroborosMo
 [[Theming]]
 
 ### Modules
-[[Meta Module]]  
-[[Cable Color Manager]]
+[[Meta]]  
+[[Chroma]]  
+[[ST-VCA]]
 
 ## History
 [Changelog](https://github.com/Doom2fan/OuroborosModules/blob/master/CHANGELOG.md)
