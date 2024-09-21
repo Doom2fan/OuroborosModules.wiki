@@ -1,4 +1,4 @@
-![An image of Bernoulli's panel](https://github.com/Doom2fan/OuroborosModules/blob/master/docs/images/modules/Bernoulli.png)
+![An image of Bernoulli's panel](https://github.com/Doom2fan/OuroborosModules/blob/master/docs/images/modules/BernoulliGates.png)
 
 ## Features
   * Bank of 8 Bernoulli gates
