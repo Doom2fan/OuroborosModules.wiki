@@ -10,7 +10,7 @@
 ## Usage
 Takes in 3 voltages as inputs, and sorts them into minimum, middle/median and maximum values.  
 Essentially, the voltages are chopped into layers. The inputs will "cut" through each other as they rise and fall, this is most noticeable when viewing all 3 outputs simultaneously in a scope.  
-When used polyphonically, the outputs will have the same polyphony as the input with the least channels.
 ![An image of Median "slicing" waves](https://github.com/Doom2fan/OuroborosModules/blob/master/docs/images/Median_SlicedWaves.png)
 
-Oversampling can be expensive, so it should only be used when necessary.
+When used polyphonically, the outputs will have the same polyphony as the input with the least channels.  
+Oversampling is expensive, so it should only be used when necessary.
