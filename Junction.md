@@ -1,0 +1,16 @@
+![An image of Junction's panel](https://github.com/Doom2fan/OuroborosModules/blob/master/docs/images/modules/Junction.png)
+
+## Features
+  * 8-in 2-out signal router
+  * Polyphony support
+
+## Usage
+Inspired by switched multiples modules, Junction takes eight inputs and distributes them to two outputs based on three-state switches.  
+When multiple inputs are routed to the same output, they are added together, clamping at -10V and 10V.  
+If an output has no inputs routed to it, it will output 0V. Disconnected inputs are ignored.
+
+By default, the polyphony count of the output channels is based on the highest channel count of the connected inputs. This may be changed in the right click menu to determine the channel count of the outputs based only on the channel counts of the inputs routed to them.
+
+## Right click menu options
+  * Determine polyphony from selected inputs
+    * When enabled, the polyphony count of the outputs is determined based on the inputs routed to them.
