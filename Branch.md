@@ -9,7 +9,7 @@ Inspired by switched multiples modules, Branch takes two inputs and distributes 
 
 When its corresponding knob is turned to the left, a destination will output the voltages from input A. To the right, it'll output the voltages from B. When centered, it will output 0V.
 
-By default, the polyphony count of the destinations is based on the highest channel count of the two inputs. This may be changed in the right click menu to determine the channel count of the destinations based only on the channel counts of the inputs routed to them.
+By default, the polyphony count of the destinations is based on the highest channel count of the two inputs. This may be changed in the right click menu so that the destinations determine their channel counts based only on the inputs routed to them.
 
 ## Right click menu options
   * Determine polyphony from selected source
