@@ -12,7 +12,7 @@ When its corresponding knob is turned to the left, the input will be sent to out
 When multiple inputs are routed to the same output, they are added together, clamping at -10V and 10V.  
 If an output has no inputs routed to it, it will output 0V. Disconnected inputs are ignored.
 
-By default, the polyphony count of the outputs is based on the highest channel count of all connected inputs. This may be changed in the right click menu so the outputs determine their channel counts based only on the inputs routed to them.
+By default, the polyphony count of the outputs is based on the highest channel count of all connected inputs. This may be changed in the right click menu so that the outputs determine their channel counts based only on the inputs routed to them.
 
 ## Right click menu options
   * Determine polyphony from selected inputs
