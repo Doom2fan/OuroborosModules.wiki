@@ -1,4 +1,4 @@
-![An image of Junction's panel](https://github.com/Doom2fan/OuroborosModules/blob/master/docs/images/modules/Junction.png)
+![An image of Junction's panel](https://github.com/Doom2fan/OuroborosModules/blob/develop/docs/images/modules/Junction.png)
 
 ## Features
   * 8-in 2-out signal router
