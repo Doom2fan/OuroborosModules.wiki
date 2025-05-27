@@ -11,7 +11,11 @@ Nightly builds are also available [here](https://github.com/Doom2fan/OuroborosMo
 ### Modules
 [[Meta]]  
 [[Chroma]]  
-[[ST‐VCA]]
+[[ST‐VCA]]  
+[[Bernoulli]]  
+[[Median]]  
+[[Junction]]  
+[[Branch]]
 
 ## History
 [Changelog](https://github.com/Doom2fan/OuroborosModules/blob/master/CHANGELOG.md)
