@@ -8,7 +8,10 @@
   * Normalled trigger inputs
 
 ## Usage
-Send gates or triggers to the trigger inputs. On every rising edge, the module randomly choose between the two outputs. The probability knob skews the odds of one output being chosen over the other, with 0% favoring output A and 100% favoring output B.  
-In toggle mode, the module will randomly choose between switching outputs and doing nothing. With probability at 0%, the inputs will never switch, while at 100% they will switch at every rising edge.  
-Latch mode makes the output stay on at all times, even when there is no gate or trigger at the trigger input.  
+Send gates or triggers to the trigger inputs. When the module receives a trigger or gate, it will randomly choose between the two outputs. The probability knob skews the odds of one output being chosen over the other, with 0% favouring output A and 100% favouring output B.  
+The selected output will stay on for as long the trigger input is high.
+
+In toggle mode, the module will randomly choose between alternating to the opposite output or staying at the current one. With probability at 0%, the inputs will never switch, while at 100% they will switch every time a trigger or gate is received.
+
+In Latch mode, the selected output stays on at all times, even when there is no gate or trigger at the trigger input.  
 The trigger inputs are normalled from the top down.
