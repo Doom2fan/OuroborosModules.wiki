@@ -8,7 +8,7 @@ Junction is a switched mult with 8 inputs and 2 outputs. Counterpart to [Branch]
   * Polyphony support
 
 ## Usage
-Inspired by switched multiples modules, Junction takes eight inputs and distributes them to two outputs based on three-state switches. It is the 8-in 2-out counterpart to Branch.
+Inspired by switched multiples modules, Junction takes eight inputs and distributes them to two outputs based on three-state switches. It is the 8-in 2-out counterpart to [Branch](Branch).
 
 When its corresponding knob is turned to the left, the input will be sent to output A. To the right, it'll be sent to output B. When centered, it'll not be routed anywhere.
 
