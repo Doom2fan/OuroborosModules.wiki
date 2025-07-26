@@ -15,3 +15,11 @@ In toggle mode, the module will randomly choose between alternating to the oppos
 
 In Latch mode, the selected output stays on at all times, even when there is no gate or trigger at the trigger input.  
 The trigger inputs are normalled from the top down.
+
+## Right click menu options
+  * Randomize probabilities
+    * When enabled, probabilities will be randomized when Rack's "Randomize" option is used.
+  * Randomize probabilities CV attenuators
+    * When enabled, the probability CV attenuators will be randomized when Rack's "Randomize" option is used.
+  * Randomize modes
+    * When enabled, the mode selectors will be randomized when Rack's "Randomize" option is used.
