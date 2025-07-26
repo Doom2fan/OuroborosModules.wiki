@@ -8,7 +8,7 @@ Branch is a switched mult/router with 2 inputs and 8 outputs. Counterpart to [Ju
   * Polyphony support
 
 ## Usage
-Inspired by switched multiples modules, Branch takes two inputs and distributes them to eight outputs based on three-state switches. It is the 2-in 8-out counterpart to Junction.
+Inspired by switched multiples modules, Branch takes two inputs and distributes them to eight outputs based on three-state switches. It is the 2-in 8-out counterpart to [Junction](Junction).
 
 When its corresponding knob is turned to the left, a destination will output the voltages from input A. To the right, it'll output the voltages from B. When centered, it will output 0V.
 
