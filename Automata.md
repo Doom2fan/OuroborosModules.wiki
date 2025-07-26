@@ -1,6 +1,6 @@
 ![An image of Automata's panel](https://github.com/Doom2fan/OuroborosModules/blob/master/docs/images/modules/Automata.png)
 
-## Summary
+## Description
 Automata is a sequencer based on [Conway's Game of Life](https://en.wikipedia.org/wiki/Conway%27s_Game_of_Life), supporting trigger and CV outputs, with support for other [Life-like rules](https://en.wikipedia.org/wiki/Life-like_cellular_automaton).
 
 ## Features
