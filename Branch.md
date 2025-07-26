@@ -1,5 +1,8 @@
 ![An image of Branch's panel](https://github.com/Doom2fan/OuroborosModules/blob/develop/docs/images/modules/Branch.png)
 
+## Description
+Branch is a switched mult/router with 2 inputs and 8 outputs. Counterpart to [Junction](Junction).
+
 ## Features
   * 2-in 8-out signal router
   * Polyphony support
