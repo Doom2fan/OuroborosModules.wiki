@@ -10,7 +10,9 @@
   * User selectable default collection when adding to a patch
 
 ## Usage
-Colors can be selected by clicking on the colors list on the panel, or through key mappings. There are also key mappings to cycle forwards and backwards through the color list, available in the global settings menu.  
+Colors can be selected by clicking on the colors list on the panel, or through key mappings.  
+There are also key mappings to cycle forwards and backwards through the color list, available in the global settings menu.
+
 To modify a color or give it a key mapping, right click its entry in the colors list.
 
 
