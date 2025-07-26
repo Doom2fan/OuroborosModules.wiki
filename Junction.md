@@ -1,5 +1,8 @@
 ![An image of Junction's panel](https://github.com/Doom2fan/OuroborosModules/blob/develop/docs/images/modules/Junction.png)
 
+## Description
+Junction is a switched mult with 8 inputs and 2 outputs. Counterpart to [Branch](Branch).
+
 ## Features
   * 8-in 2-out signal router
   * Polyphony support
