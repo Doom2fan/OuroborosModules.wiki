@@ -1,6 +1,6 @@
 ![An image of Meta's panel](https://github.com/Doom2fan/OuroborosModules/blob/master/docs/images/modules/MetaModule.png)
 
-## Summary
+## Description
 Meta adds meta features to VCV Rack. (Described below)
 
 ## Features
