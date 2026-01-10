@@ -15,9 +15,9 @@ Nightly builds are also available [here](https://github.com/Doom2fan/OuroborosMo
 [[Bernoulli]]  
 [[Median]]  
 [[Junction]]  
-[[Branch]]
-[[Automata]]
-[[Warp]]
+[[Branch]]  
+[[Automata]]  
+[[Warp]]  
 
 ## History
 [Changelog](https://github.com/Doom2fan/OuroborosModules/blob/master/CHANGELOG.md)
