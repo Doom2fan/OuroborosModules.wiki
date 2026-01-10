@@ -6,8 +6,8 @@ The plugin can be installed from the [VCV Library](https://library.vcvrack.com/O
 Nightly builds are also available [here](https://github.com/Doom2fan/OuroborosModules/releases/tag/Nightly). Please see [[this page|Using Nightlies]] for information on using nightlies, as new modules may not appear in the module browser otherwise.
 
 ## Manual
-[[Theming]]
-[[Using Nightlies]]
+[[Theming]]  
+[[Using Nightlies]]  
 
 ### Modules
 [[Meta]]  
