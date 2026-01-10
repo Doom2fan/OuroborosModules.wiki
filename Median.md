@@ -8,7 +8,7 @@ Median is a 3-element voltage sorter. It sorts three voltages into minimum, midd
   * Polyphonic
   * Attenuverters and offsets on the inputs
   * Output monitoring LEDs
-  * Optional oversampling modes for use with audio.
+  * Optional oversampling modes for use with audio
 
 ## Usage
 Takes in 3 voltages as inputs, and sorts them into minimum, middle/median and maximum values.
