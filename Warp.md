@@ -3,7 +3,7 @@
 ## Description
 Warp is a phase distortion waveshaper.
 
-Unlike more common types of distortion, which work by applying gain to a signal and clipping or folding the signal, phase distortion works by modulating the phase of the audio signal. This means the amplitude of the signal is largely unaffected, while still generating new overtones.  
+Unlike more common types of distortion, which work by applying gain to a signal and clipping or folding it, phase distortion works by modulating the phase of the audio signal. This means the amplitude of the signal is largely unaffected, while still generating new overtones.  
 Phase distortion is closely related to "frequency modulation" in oscillators, except applied to audio.
 
 ## Features
