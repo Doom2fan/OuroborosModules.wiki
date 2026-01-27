@@ -11,6 +11,6 @@ Reset Helper is an utility to make it easier to reset sequencers from multiple s
 ## Usage
 Takes in gates and triggers and outputs them as triggers, with a controllable trigger length ("TRG LEN") and "Merge window" ("WINDOW").
 
-After a trigger is output, new incoming triggers will be ignored for the length of time specified by the "Merge window" knob.
+After a trigger is output, new incoming triggers will be ignored for the length of time specified by the "Merge window" knob. New incoming triggers received while a trigger is already being output will not lengthen the trigger pulse.
 
-New incoming triggers received while a trigger is already being output will not lengthen the trigger pulse. 
+The trigger output's channel count will match the highest channel count of the inputs. When polyphony is being used, inputs with only a single channel will trigger all output channels.
