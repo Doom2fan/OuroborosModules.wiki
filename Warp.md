@@ -12,6 +12,10 @@ Phase distortion is closely related to "frequency modulation" in oscillators, ex
   * Linear-phase oversampling (default 4x)
   * Polyphonic
 
+## Demo video (Volume warning!)
+https://www.youtube.com/watch?v=-L7V-aQ4DtQ  
+[![Warp demo video](https://img.youtube.com/vi/-L7V-aQ4DtQ/0.jpg)](https://www.youtube.com/watch?v=-L7V-aQ4DtQ)
+
 ## Usage
 Takes in an audio signal ("IN"), with an optional input to use a different modulator ("OUT"), and performs phase distortion waveshaping on the signal.
 
