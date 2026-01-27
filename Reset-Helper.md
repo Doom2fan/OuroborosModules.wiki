@@ -14,3 +14,5 @@ Takes in gates and triggers and outputs them as triggers, with a controllable tr
 After a trigger is output, new incoming triggers will be ignored for the length of time specified by the "Merge window" knob. New incoming triggers received while a trigger is already being output will not lengthen the trigger pulse.
 
 The trigger output's channel count will match the highest channel count of the inputs. When polyphony is being used, inputs with only a single channel will trigger all output channels.
+
+The input and output indicator lights will become blue when polyphonic.
