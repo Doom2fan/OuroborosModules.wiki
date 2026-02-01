@@ -7,7 +7,7 @@ Unlike more common types of distortion, which work by applying gain to a signal 
 Phase distortion is closely related to "frequency modulation" in oscillators, except applied to audio.
 
 ## Features
-  * Normalled modulator input
+  * Separate signal and modulator inputs.
   * Amount and bias CV control
   * Linear-phase oversampling (default 4x)
   * Polyphonic
