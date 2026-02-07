@@ -25,4 +25,4 @@ Nightly builds are also available [here](https://github.com/Doom2fan/OuroborosMo
 [[Conductor - Grid]]  
 
 ## History
-[Changelog](https://github.com/Doom2fan/OuroborosModules/blob/master/CHANGELOG.md)
+[Changelog](https://github.com/Doom2fan/OuroborosModules/blob/develop/CHANGELOG.md)
