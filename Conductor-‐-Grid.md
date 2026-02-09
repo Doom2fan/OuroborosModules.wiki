@@ -13,6 +13,7 @@ To use it, place it directly to the right of the Conductor module or one of the 
 
 Click the large pads to queue a pattern. Clicking the pad for the pattern that is currently queued will dequeue that pattern.
 
-The pad for the queued pattern will blink blue, while the pad for the current pattern will light up red.
+The pad for the queued pattern will blink blue, while the pad for the current pattern will light up red.  
+The currently queued pattern's number will also be shown in the QUEUE display.
 
-The "+" and "-" buttons increment and decrement the current page number, respectively.
+The current page number is shown in the PAGE display. The "+" and "-" buttons increment and decrement the current page number, respectively.
