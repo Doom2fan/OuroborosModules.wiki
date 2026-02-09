@@ -7,7 +7,7 @@ Conductor - External is an external controller expander for [[Conductor]], a per
   * "Knob indexing", "Scroll" and "Note map" input modes
 
 ## Usage
-Conductor - External must be used with the main Conductor module. Multiple instances of Conductor - External can be used simultaneously. It can also be used simultaneously with [[Conductor - Grid]].
+Conductor - External must be used with the main Conductor module. Multiple instances of Conductor - External can be used simultaneously. It can also be used simultaneously with [[Conductor ‐ Grid]].
 
 To use it, place it directly to the right of the Conductor module or one of the Conductor expanders, touching the other module.
 
