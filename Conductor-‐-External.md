@@ -36,7 +36,7 @@ The MAP button is inactive in this mode.
 ### Note map mode
 This mode is designed for use with pads or keys outputting V/Oct.
 
-The CV1 input takes in arbitrary V/Oct values, which are then quantized to 24 values per octave, which is then mapped by the user to arbitrary patterns.
+The CV1 input takes in arbitrary V/Oct values, which are then quantized to 24 values per octave, which can then mapped by the user to arbitrary patterns.
 
 Pressing the MAP button enters mapping mode. In mapping mode, the pattern currently selected in Conductor will be mapped to the current note in CV1 when a gate or trigger is received in the GATE input.  
 The MAP button lights up blue while in mapping mode.
