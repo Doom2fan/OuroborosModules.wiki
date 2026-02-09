@@ -22,7 +22,7 @@ Nightly builds are also available [here](https://github.com/Doom2fan/OuroborosMo
 [[Warp]]  
 [[Conductor]]  
 [[Conductor ‐ External]]  
-[[Conductor - Grid]]  
+[[Conductor ‐ Grid]]  
 
 ## History
 [Changelog](https://github.com/Doom2fan/OuroborosModules/blob/develop/CHANGELOG.md)
