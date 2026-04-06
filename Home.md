@@ -20,6 +20,7 @@ Nightly builds are also available [here](https://github.com/Doom2fan/OuroborosMo
 [[Branch]]  
 [[Automata]]  
 [[Warp]]  
+[[Reset Helper]]  
 [[Conductor]]  
 [[Conductor ‐ External]]  
 [[Conductor ‐ Grid]]  
