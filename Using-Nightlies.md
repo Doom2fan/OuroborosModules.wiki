@@ -7,7 +7,7 @@ Simply follow the installation instructions below, no extra steps needed.
 Simply follow the installation instructions below, no extra steps needed.
 
 ## If you're currently subscribed to individual Ouroboros Industries modules
-Follow the instructions below to either subscribe to the plugin, or if you'd really prefer to only have some of the modules in the browser, manually edit your settings file.
+Follow the instructions below to either subscribe to the plugin, or if you'd really prefer to only have some of the modules in the browser, unsubscribe and manually edit your settings file.
 
 ## If you've been previously subscribed to the OuroborosModules plugin, any individual Ouroboros Industries modules, but are not subscribed anymore
 Follow the installation instructions.
@@ -32,6 +32,8 @@ If you do not see the modules in the module browser and "Ouroboros Industries" i
 ## Manual settings file editing
 Warning: This is an complicated method. The settings file has a specific format that must be followed rigidly. Any deviations from it will cause VCV Rack to consider the file invalid, and request to reset your settings to default or exit.
 Therefore, you should make backups and be ready to fix mistakes by yourself, or follow one of the simpler methods.
+
+If you're currently subscribed to a module, you will need to unsubscribe from it, as VCV may revert your changes otherwise.
 
 * Open the VCV Rack user folder
 ![An image showing how to open the user folder](https://github.com/Doom2fan/OuroborosModules/blob/develop/docs/images/using-nightlies/OpenUserFolder.png)
