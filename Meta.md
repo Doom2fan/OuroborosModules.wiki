@@ -1,7 +1,7 @@
 ![An image of Meta's panel](https://github.com/Doom2fan/OuroborosModules/blob/master/docs/images/modules/MetaModule.png)
 
 ## Description
-Meta adds meta features to VCV Rack. (Described below)
+Meta adds meta features to VCV Rack, like cable sounds.
 
 ## Features
   * Cable plug and unplug sounds
