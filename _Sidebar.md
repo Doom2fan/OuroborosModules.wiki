@@ -1,6 +1,7 @@
 * [[Home]]
 * [[Theming]]
 * [[Using Nightlies]]
+* [[Bug reporting and feature suggestions]]
 * Modules
   * [[Meta]]
   * [[Chroma]]
