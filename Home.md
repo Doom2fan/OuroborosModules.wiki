@@ -10,7 +10,6 @@ Nightly builds are also available [here](https://github.com/Doom2fan/OuroborosMo
 [[Theming]]  
 [[Using Nightlies]]  
 [[Bug reporting and feature suggestions]]  
-[Changelog](https://github.com/Doom2fan/OuroborosModules/blob/develop/CHANGELOG.md)  
 
 ### Modules
 [[Meta]]  
@@ -26,3 +25,6 @@ Nightly builds are also available [here](https://github.com/Doom2fan/OuroborosMo
 [[Conductor]]  
 [[Conductor ‐ External]]  
 [[Conductor ‐ Grid]]  
+
+## History
+[Changelog](https://github.com/Doom2fan/OuroborosModules/blob/develop/CHANGELOG.md)  
