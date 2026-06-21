@@ -17,7 +17,7 @@ https://www.youtube.com/watch?v=-L7V-aQ4DtQ
 [![Warp demo video](https://img.youtube.com/vi/-L7V-aQ4DtQ/0.jpg)](https://www.youtube.com/watch?v=-L7V-aQ4DtQ)
 
 ## Usage
-Takes in an audio signal ("IN"), with an optional input to use a different modulator ("OUT"), and performs phase distortion waveshaping on the signal.
+Takes in an audio signal ("IN"), with an optional input to use a different modulator ("MOD"), and performs phase distortion waveshaping on the signal.
 
 When unpatched, the modulator input ("MOD") is normalled to the signal input ("IN").
 
