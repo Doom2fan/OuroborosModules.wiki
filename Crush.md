@@ -1,14 +1,14 @@
 ![An image of Crush's panel](https://github.com/Doom2fan/OuroborosModules/blob/develop/docs/images/modules/Crush.png)
 
 ## Description
-Crush strips away dynamics and envelopes from audio signals, "flattening" them to a specified volume level.
+Crush strips away dynamics and envelopes from audio signals, "crushing" them to a specified volume level.
 
 At its core, Crush is essentially a limiter that also limits "upwards", reshaping signals with amplitudes both above and below the target level.
 
 Crush can also be used as an envelope follower by using the Envelope ("ENV") output.
 
 ## Features
-  * Depth control over how much the signal is "flattened"
+  * Depth control over how much the signal is "crushed"
   * Controllable target level
   * CV inputs for depth and target level
   * Envelope follower output
@@ -20,12 +20,12 @@ Crush can also be used as an envelope follower by using the Envelope ("ENV") out
   * Replacing the envelopes of samples or other types of signals with "baked-in" envelopes
 
 ## Usage
-Takes in an audio signal ("IN") and removes its dynamics until it is as "flattened" as possible, by lowering and raising the signal's level.
+Takes in an audio signal ("IN") and removes its dynamics until it is as "crushed" as possible, by lowering and raising the signal's level.
 
 The "Target level" knob sets the level to which the signal will be lowered and raised to by Crush.
 The associated input takes in the desired target amplitude in volts. When patched, the knob has no effect, and only the input is used.
 
-The "Depth" knob smoothly morphs from the unmodified signal at 0%, to fully flattened at 100%. This is combined with the target level so that it does not affect the level of the unmodified signal.
+The "Depth" knob smoothly morphs from the unmodified signal at 0%, to fully crushed at 100%. This is combined with the target level so that it does not affect the level of the unmodified signal.
 
 The "Fall time" knob controls the fall (or "release") time of Crush's internal envelope follower, affecting both the effect itself and the envelope output.  
 It is set to 250ms by default, which has been determined to work for most signals. If your signal contains abrupt drops in level, such as playing staccato on a guitar, you may need to lower the fall time. Setting the fall time too low will cause the signal to distort.
