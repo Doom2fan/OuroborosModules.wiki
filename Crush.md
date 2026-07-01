@@ -19,6 +19,10 @@ Crush can also be used as an envelope follower by using the Envelope ("ENV") out
   * "Normalizing" audio for use as modulation, such as with [[Warp]]'s "Modulator" input
   * Replacing the envelopes of samples or other types of signals with "baked-in" envelopes
 
+## Demo video (Volume warning!)
+https://www.youtube.com/watch?v=XxCc4s05b-M  
+[![Warp demo video](https://img.youtube.com/vi/XxCc4s05b-M/0.jpg)](https://www.youtube.com/watch?v=XxCc4s05b-M)
+
 ## Usage
 Takes in an audio signal ("IN") and removes its dynamics until it is as "crushed" as possible, by lowering and raising the signal's level.
 
