@@ -18,3 +18,4 @@
   * [[Conductor ‐ Grid]]
   * [[Crush]]
 * [[Developer info]]
+* [[Credits & Licenses]]
