@@ -30,16 +30,16 @@ Module panels, components and themes by Chronos "phantombeta" Ouroboros. They ar
 
 res/icons/BleedingEye.svg [CC-BY 3.0] - By lorc (@ http://lorcblog.blogspot.com), from game-icons.net  
 res/icons/Dragon.svg [CC-BY 3.0] - By lorc (@ http://lorcblog.blogspot.com), from game-icons.net  
-res/icons/InfoCircle.svg [CC-BY 3.0] - By Delapouite (@ https://delapouite.com), from game-icons.net
+res/icons/InfoCircle.svg [CC-BY 3.0] - By Delapouite (@ https://delapouite.com), from game-icons.net  
 
 ### Sounds
 res/sounds/Jack_Connect.wav [CC-BY-SA 4.0] - Edited from "plugging_audioJack_into_mixer.wav" (CC-BY 4.0) by elvish_paisley at freesound.org by Chronos "phantombeta" Ouroboros  
 res/sounds/Jack_Disconnect.wav [CC-BY-SA 4.0] - Edited from "plug in jack 6.3mm plug in and pull out sound effect" (CC-BY 4.0) by Garuda1982 at freesound.org by Chronos "phantombeta" Ouroboros  
 
 ### Fonts
-Doto [SIL Open Font License] - (c) 2024 The Doto Project Authors (https://github.com/oliverlalan/Doto)
-Inconsolata [SIL Open Font License] - (c) 2006 The Inconsolata Project Authors
-Roboto [SIL Open Font License] - (c) 2011 The Roboto Project Authors (https://github.com/googlefonts/roboto-classic)
+Doto [SIL Open Font License] - (c) 2024 The Doto Project Authors (https://github.com/oliverlalan/Doto)  
+Inconsolata [SIL Open Font License] - (c) 2006 The Inconsolata Project Authors  
+Roboto [SIL Open Font License] - (c) 2011 The Roboto Project Authors (https://github.com/googlefonts/roboto-classic)  
 
 # Libraries
 * AudioFile.h [MIT] - (c) 2017 Adam Stark
@@ -52,7 +52,7 @@ Roboto [SIL Open Font License] - (c) 2011 The Roboto Project Authors (https://gi
   * vcv-svghelper [MIT] - (c) 2023 Dustin Lacewell
 
 # Code
-Surge XT's Hilbert Transform from sst-basic-blocks (src/DSP/HilbertTransform.h) [GNU GPL 3.0 or later -OR- MIT] - (c) Various authors, Surge Synth Team
-VCV Fundamental VCA, used in ST-VCA [GNU GPL 3.0] - (c) 2016-2023 VCV
-VCV Rack text field (src/UI/MenuItems/TextField.hpp/cpp) [GNU GPL 3.0] - (c) 2016-2023 VCV
-ChowDSP's IIR and Biquad filter code [GNU GPL 3.0] - (c) ChowDSP/Jatin Chowdhury
+Surge XT's Hilbert Transform from sst-basic-blocks (src/DSP/HilbertTransform.h) [GNU GPL 3.0 or later -OR- MIT] - (c) Various authors, Surge Synth Team  
+VCV Fundamental VCA, used in ST-VCA [GNU GPL 3.0] - (c) 2016-2023 VCV  
+VCV Rack text field (src/UI/MenuItems/TextField.hpp/cpp) [GNU GPL 3.0] - (c) 2016-2023 VCV  
+ChowDSP's IIR and Biquad filter code [GNU GPL 3.0] - (c) ChowDSP/Jatin Chowdhury  
