@@ -25,11 +25,12 @@ Roboto [SIL Open Font License] - (c) 2011 The Roboto Project Authors (https://gi
 * RackSDK.cmake [MIT] - (c) 2023 Silvio Kunaschk
 * sst-rackhelpers [MIT] - (c) 2023 Paul Walker and authors in the Github Transaction Log
 * vcv-rackthemer [MIT] - (c) 2024 Chronos "phantombeta" Ouroboros
-  * VCV Rack SVG drawing code [GNU GPL 3.0 or later] - (c) 2016-2023 VCV
+  * VCV Rack SVG drawing code [GNU GPL 3.0] - (c) 2016-2023 VCV
   * svg_theme [zlib license] - (c) 2023 Paul Chase Dempsey
   * vcv-svghelper [MIT] - (c) 2023 Dustin Lacewell
 
 # Code
 Surge XT's Hilbert Transform from sst-basic-blocks (src/DSP/HilbertTransform.h) [GNU GPL 3.0 or later -OR- MIT] - (c) Various authors, Surge Synth Team
-VCV Fundamental VCA, used in ST-VCA [GNU GPL 3.0 or later] - (c) 2016-2023 VCV
-VCV Rack text field (src/UI/MenuItems/TextField.hpp/cpp) [GNU GPL 3.0 or later] - (c) 2016-2023 VCV
+VCV Fundamental VCA, used in ST-VCA [GNU GPL 3.0] - (c) 2016-2023 VCV
+VCV Rack text field (src/UI/MenuItems/TextField.hpp/cpp) [GNU GPL 3.0] - (c) 2016-2023 VCV
+ChowDSP's IIR and Biquad filter code [GNU GPL 3.0] - (c) ChowDSP/Jatin Chowdhury
