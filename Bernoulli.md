@@ -1,4 +1,4 @@
-![An image of Bernoulli's panel](https://github.com/Doom2fan/OuroborosModules/blob/master/docs/images/modules/BernoulliGates.png)
+![An image of Bernoulli's panel](https://github.com/Doom2fan/OuroborosModules/blob/develop/docs/images/modules/BernoulliGates.png)
 
 ## Description
 Bernoulli is a bank of 8 bernoulli gates with selectable modes and CV control.
