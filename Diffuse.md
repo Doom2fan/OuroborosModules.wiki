@@ -1,4 +1,4 @@
-![An image of Diffuse's panel](https://github.com/Doom2fan/OuroborosModules/blob/master/docs/images/modules/Diffuse.png)
+![An image of Diffuse's panel](https://github.com/Doom2fan/OuroborosModules/blob/develop/docs/images/modules/Diffuse.png)
 
 ## Description
 Diffuse is a Schroeder allpass filter, a common building block for reverbs and physical modelling algorithms.
