@@ -1,4 +1,4 @@
-![An image of Chroma's panel](https://github.com/Doom2fan/OuroborosModules/blob/master/docs/images/modules/CableColorModule.png)
+![An image of Chroma's panel](https://github.com/Doom2fan/OuroborosModules/blob/develop/docs/images/modules/CableColorModule.png)
 
 ## Description
 Chroma is a cable colour manager with labels and support for multiple colour collections.
