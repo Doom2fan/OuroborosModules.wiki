@@ -1,4 +1,4 @@
-![An image of Median's panel](https://github.com/Doom2fan/OuroborosModules/blob/master/docs/images/modules/Median.png)
+![An image of Median's panel](https://github.com/Doom2fan/OuroborosModules/blob/develop/docs/images/modules/Median.png)
 
 ## Description
 Median is a 3-element voltage sorter. It sorts three voltages into minimum, middle, and maximum.
