@@ -33,20 +33,24 @@ To modify a color or give it a key mapping, right click its entry in the colors 
   * Delete all colors
 
 ## Local style options
-  * Emblem location
-    * Overrides the default emblem location option
+  * Emblem location [Default: "Default" (uses the global option)]
+    * Overrides the global emblem location option
+  * Color list glows in the dark [Default: "Default" (uses the global option)]
+    * Overrides the global "color list glows in the dark" option
 
 ## Global settings
   * Visual
-    * Display key mappings
+    * Display key mappings [Default: On]
       * Whether to show key mappings in the colors list
-    * Center emblem
+    * Center emblem [Default: On]
       * Whether to center the emblem in the module or place it on the bottom
+    * Color list glows in the dark [Default: On]
+      * Whether the color list glows in the dark when 
   * Behaviour
-    * Latch color
+    * Latch color [Default: On]
       * When on, keep the last used color selected
       * When off, rotates through the list of colors
-    * Port hover mode
+    * Port hover mode [Default: Off]
       * When on, allows you to change the colors of all cables connected to a port by hovering it and pressing a color's key mapping
   * Global key mappings
     * Toggle latch color
