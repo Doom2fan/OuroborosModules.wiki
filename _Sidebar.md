@@ -17,5 +17,6 @@
   * [[Conductor ‐ External]]
   * [[Conductor ‐ Grid]]
   * [[Crush]]
+  * [[Diffuse]]
 * [[Developer info]]
 * [[Credits & Licenses]]
