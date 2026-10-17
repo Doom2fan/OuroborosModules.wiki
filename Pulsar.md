@@ -69,6 +69,8 @@ The display shows the shape of the pulsaret, the emission and formant frequencie
 ![A diagram of Pulsar's display](https://github.com/Doom2fan/OuroborosModules/blob/develop/docs/images/Pulsar_DisplayDiagram.png)
 
 ## Usage
+By default, a DC blocker is used in audio rate modes. This may be disabled in the right click menu.
+
 ### Masking modes
 #### Burst/Channel mode
 In *Burst/Channel* mode, pulsarets will be emitted as X bursts followed by Y rests, specified by the *burst count* (**BURST**) and *rest count* (**REST**) controls.
@@ -105,6 +107,30 @@ In this mode, the frequency ranges and the *emission frequency* knob are used on
 The decoupled modes unlinks the formant frequency from the emission frequency, ignoring it and the V/Oct input. In this mode, the formant frequency knob acts as an absolute frequency in Hz.
 
 Both modes use the **FORMANT** input, following 1 V/Oct when the attenuverter is at 100%.
+
+
+## Right click menu options
+  * Oversampling
+    * Off, 2x, 4x, 8x and 16x
+    * Defaults to **4x**
+    * Linear-phase oversampling (worth noting this introduces a few dozen samples of delay)
+  * Channel count
+    * Auto, and 1 through 16 channels, controls how many polyphony channels are used
+    * Defaults to **Auto**
+  * Display polyphony channel
+    * 1 through 16, controls which polyphony channel to use for the display
+    * Defaults to **channel 1**
+    * If the selected channel is higher than the polyphony count, defaults to channel 1
+  * Formant frequency display mode
+    * Determines how the formant frequency is shown in the display
+    * **Auto**: Determines which mode to use based on whether the formant is decoupled
+    * **Absolute Hz**: Shows the formant frequency in Hz
+    * **Relative V/Oct**: Shows the formant frequency in V/Oct, relative to the *emission frequency*
+    * Defaults to **Auto**
+  * DC blocker (Audio rate)
+    * When enabled, Pulsar will apply DC blockers to the outputs when in audio rate modes
+  * DC blocker (Low frequency)
+    * When enabled, Pulsar will apply DC blockers to the outputs when in low frequency modes
 
 ## Glossary
 Pulsar:
