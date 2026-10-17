@@ -51,9 +51,9 @@ Refer to the section describing the masking modes for further information.
 **FORMANT** switches the formant between *Linked*, *Decoupled - Audio rate* and *Decoupled - Low frequency* modes
 
 ## Inputs
-**V/OCT** controls the emission frequency, following 1 V/Oct.
+**V/OCT** controls the emission frequency, following 1 V/Oct. Can be used to extend the frequency range past the limits of the *emission frequency* (**FREQUENCY**) knob.
 
-**FORMANT** controls the formant frequency, following 1 V/Oct when the attenuverter is at 100%.
+**FORMANT** controls the formant frequency, following 1 V/Oct when the attenuverter is at 100%. Can be used to extend the frequency range past the limits of the *formant frequency* (**FORMANT**) knob.
 
 **WAVE CLUSTER**, **WAVE SHAPE**, **WAVE FOLD**, **WINDOW AMOUNT**, **WINDOW SHAPE**, **WINDOW SKEW**, **BURST** and **REST** control the controls with the same names.
 
