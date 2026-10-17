@@ -18,5 +18,6 @@
   * [[Conductor ‐ Grid]]
   * [[Crush]]
   * [[Diffuse]]
+  * [[Pulsar]]
 * [[Developer info]]
 * [[Credits & Licenses]]
