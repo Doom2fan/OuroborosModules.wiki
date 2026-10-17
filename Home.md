@@ -25,7 +25,9 @@ Nightly builds are also available [here](https://github.com/Doom2fan/OuroborosMo
 [[Conductor]]  
 [[Conductor ‐ External]]  
 [[Conductor ‐ Grid]]  
+[[Diffuse]]  
 [[Crush]]  
+[[Pulsar]]  
 
 ## Links
 * [Changelog](https://github.com/Doom2fan/OuroborosModules/blob/develop/CHANGELOG.md)
