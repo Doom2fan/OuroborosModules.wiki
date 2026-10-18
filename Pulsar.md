@@ -51,6 +51,8 @@ Refer to the section describing the masking modes for further information.
 **FORMANT** switches the formant between *Linked*, *Decoupled - Audio rate* and *Decoupled - Low frequency* modes
 
 ## Inputs
+All inputs are audio-rate, but new settings are only applied when a pulsaret is emitted. Currently-playing pulsarets retain the values the controls had when they were emitted.
+
 **V/OCT** controls the emission frequency, following 1 V/Oct. Can be used to extend the frequency range past the limits of the *emission frequency* (**FREQUENCY**) knob.
 
 **FORMANT** controls the formant frequency, following 1 V/Oct when the attenuverter is at 100%. Can be used to extend the frequency range past the limits of the *formant frequency* (**FORMANT**) knob.
