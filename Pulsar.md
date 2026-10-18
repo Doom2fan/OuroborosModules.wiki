@@ -57,6 +57,8 @@ All inputs are audio-rate, but new settings are only applied when a pulsaret is 
 
 **FORMANT** controls the formant frequency, following 1 V/Oct when the attenuverter is at 100%. Can be used to extend the frequency range past the limits of the *formant frequency* (**FORMANT**) knob.
 
+**SYNC** hard syncs the emission, restarting the internal emission oscillator and emitting a pulsaret.
+
 **WAVE CLUSTER**, **WAVE SHAPE**, **WAVE FOLD**, **WINDOW AMOUNT**, **WINDOW SHAPE**, **WINDOW SKEW**, **BURST** and **REST** control the controls with the same names.
 
 ## Outputs
@@ -100,7 +102,7 @@ The **Audio rate** and **Low frequency**
 **Audio rate** ranges from 16 Hz to 16 KHz.  
 **Low frequency** ranges from 0.125 Hz to 128 Hz.
 
-The **triggered** modes turn off internal pulsar emission, instead only emitting through use of the **Sync** input.  
+The **triggered** modes turn off internal pulsar emission, instead only emitting pulsarets through use of the **Sync** input.  
 In this mode, the frequency ranges and the *emission frequency* knob are used only as a base for the **Linked** formant mode.
 
 ### Formant modes
