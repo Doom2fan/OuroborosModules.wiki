@@ -76,6 +76,10 @@ The display shows the shape of the pulsaret, the emission and formant frequencie
 By default, a DC blocker is used in audio rate modes. This may be disabled in the right click menu.
 
 ### Masking modes
+Switch color reference:
+* Green: Burst/Channel
+* Blue: Stochastic
+
 #### Burst/Channel mode
 In *Burst/Channel* mode, pulsarets will be emitted as X bursts followed by Y rests, specified by the *burst count* (**BURST**) and *rest count* (**REST**) controls.
 
@@ -87,6 +91,10 @@ As *Rest probability* (**BURST**) increases, pulsarets will be more frequently e
 *Skip probability* (**REST**) controls the chance for a pulsaret to not be emitted.
 
 ### Overlap mode
+Switch color reference:
+* Unlit: Off
+* Green: On
+
 #### Overlap off
 When overlap is off, when a new pulsaret emitted, any other currently-playing pulsarets will be crossfaded to silence. The crossfade time is controlled by the *edge factor* (**EDGE**) knob.
 
@@ -98,6 +106,12 @@ When overlap in on, pulsarets are allowed to overlap. There are 16 slots for pul
 When the formant frequency is lower than the emission frequency, it is termed *Overlapped Pulsaret-Width Modulation*, or "OPulWM".
 
 ### Frequency modes
+Switch color reference:
+* Green: Audio rate
+* Blue: Low frequency
+* Yellow: Triggered, Audio rate
+* Magenta: Triggered, Low frequency
+
 The **Audio rate** and **Low frequency**
 **Audio rate** ranges from 16 Hz to 16 KHz.  
 **Low frequency** ranges from 0.125 Hz to 128 Hz.
@@ -106,6 +120,11 @@ The **triggered** modes turn off internal pulsar emission, instead only emitting
 In this mode, the frequency ranges and the *emission frequency* knob are used only as a base for the **Linked** formant mode.
 
 ### Formant modes
+Switch color reference:
+* Unlit: Linked
+* Green: Decoupled, Audio rate
+* Blue: Decoupled, Low frequency
+
 **Linked** mode links the formant frequency to the *emission frequency*, allowing both to be controlled using only the V/Oct input, with the *formant frequency* knob acting as a relative V/Oct offset to the emission frequency.
 
 The decoupled modes unlinks the formant frequency from the emission frequency, ignoring it and the V/Oct input. In this mode, the formant frequency knob acts as an absolute frequency in Hz.
