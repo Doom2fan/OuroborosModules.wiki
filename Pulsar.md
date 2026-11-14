@@ -101,7 +101,8 @@ When overlap is off, when a new pulsaret emitted, any other currently-playing pu
 When the formant frequency is lower than the emission frequency, it is termed *Pulsaret-Width Modulation*, or "PulWM".
 
 #### Overlap on
-When overlap in on, pulsarets are allowed to overlap. There are 16 slots for pulsarets per channel, shared between bursts and rests.
+When overlap in on, pulsarets are allowed to overlap. There are 16 slots for pulsarets per channel, shared between bursts and rests.  
+If there are no empty slots when Pulsar tries to emit a pulsaret, that pulsaret won't be emitted.
 
 When the formant frequency is lower than the emission frequency, it is termed *Overlapped Pulsaret-Width Modulation*, or "OPulWM".
 
