@@ -30,10 +30,10 @@ If you do not see the modules in the module browser and "Ouroboros Industries" i
 ![An image showing how to subscribe to the plugin](https://github.com/Doom2fan/OuroborosModules/blob/develop/docs/images/using-nightlies/SubscribeToPlugin.png)
 
 ## Manual settings file editing
-Warning: This is an complicated method. The settings file has a specific format that must be followed rigidly. Any deviations from it will cause VCV Rack to consider the file invalid, and request to reset your settings to default or exit.
+Warning: This is a complicated method. The settings file has a specific format that must be followed rigidly. Any deviations from it will cause VCV Rack to consider the file invalid, and request to reset your settings to default or exit.
 Therefore, you should make backups and be ready to fix mistakes by yourself, or follow one of the simpler methods.
 
-If you're currently subscribed to individual modules, you will need to unsubscribe from it, as VCV may revert your changes otherwise.
+If you're currently subscribed to individual modules, you will need to unsubscribe from them, as VCV may revert your changes otherwise.
 
 * Open the VCV Rack user folder
 ![An image showing how to open the user folder](https://github.com/Doom2fan/OuroborosModules/blob/develop/docs/images/using-nightlies/OpenUserFolder.png)
