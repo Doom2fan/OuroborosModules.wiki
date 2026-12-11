@@ -135,9 +135,10 @@ Both modes use the **FORMANT** input, following 1 V/Oct when the attenuverter is
 
 ## Right click menu options
   * Oversampling
-    * Off, 2x, 4x, 8x and 16x
+    * Off, 2x, 4x (Recommended), 8x and 16x
     * Defaults to **4x**
     * Linear-phase oversampling (worth noting this introduces a few dozen samples of delay)
+    * While it is possible to turn off oversampling, note that there maybe be noticeable aliasing with more extreme parameters, and at high frequencies
   * Channel count
     * Auto, and 1 through 16 channels, controls how many polyphony channels are used
     * Defaults to **Auto**
