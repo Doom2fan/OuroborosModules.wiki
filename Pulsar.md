@@ -12,6 +12,11 @@ Pulsar is a pulsar synthesizer based on the concept developed by Curtis Roads. S
   * Overlap mode with 16 max pulsars
   * Polyphonic
 
+## CPU usage warning
+While great work has been taken to optimize Pulsar, certain extreme circumstances may cause very high, or even extremely high CPU usage. This generally involves high polyphony counts combined with high numbers of simultaneous pulsarets.
+
+A table with example performance numbers can be found [[at the bottom of this page|Pulsar#Example performance numbers]].
+
 ## Controls
 ### Frequency controls
 **FREQUENCY** controls the *emission frequency*, also known as the *fundamental*. In the *oscillator* modes, it controls the rate of emission of new pulsars. When the formant is not in decoupled mode, it's also used as the base frequency for the formant.  
@@ -179,3 +184,26 @@ Formant frequency:
 ## Further reading
 * [Sound Composition with Pulsars](https://archive.org/details/soundcompwithpulsars), by Curtis Roads
 * Microsound, by Curtis Roads
+
+## Example performance numbers
+These performance numbers were measured on a Ryzen 7 5700x, with VCV Rack 2 set to the following settings:
+* Threads: 1
+* Sample rate: 48 kHz
+* Audio output module's block size: 256
+* Pulsar's Emission frequency: 261.63 Hz (C4)
+* Pulsar's Edge factor: 2 ms
+
+| Polyphony count | Overlap mode | Oversampling | Frequency ratio (Emission:Formant) | CPU usage (%) |
+| --------------: | -----------: | -----------: | ---------------------------------: | ------------: |
+| 1 | Off | 4x | 1:1 / 4:1 | 1.8% |
+| 1 | Off | 16x | 1:1 / 4:1 | 3.2% |
+| 1 | On | 4x | 4:1 | 3.4% |
+| 1 | On | 16x | 4:1 | 7.4% |
+| 6 | Off | 4x | 1:1 / 4:1 | 5.7% |
+| 6 | Off | 16x | 1:1 / 4:1 | 12.3% |
+| 6 | On | 4x | 4:1 | 15% |
+| 6 | On | 16x | 4:1 | 34.3% |
+| 16 | Off | 4x | 1:1 / 4:1 | 13% |
+| 16 | Off | 16x | 1:1 / 4:1 | 30% |
+| 16 | On | 4x | 4:1 | 35.4% |
+| 16 | On | 16x | 4:1 | 82.5% |
