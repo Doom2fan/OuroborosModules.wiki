@@ -78,7 +78,10 @@ The display shows the shape of the pulsaret, the emission and formant frequencie
 ![A diagram of Pulsar's display](https://github.com/Doom2fan/OuroborosModules/blob/develop/docs/images/Pulsar_DisplayDiagram.png)
 
 ## Usage
-By default, a DC blocker is used in audio rate modes. This may be disabled in the right click menu.
+By default, a DC blocker is used in audio rate modes. This may be disabled in the right click menu.  
+In low frequency modes, the DC blocker is off by default. If using it for audio, you may want to enable the DC blocker instead.
+
+When using Pulsar as a low frequency CV source, you may want to disable oversampling and anti-aliasing in the right click menu to avoid ringing.
 
 ### Masking modes
 Switch color reference:
@@ -144,6 +147,9 @@ Both modes use the **FORMANT** input, following 1 V/Oct when the attenuverter is
     * Defaults to **4x**
     * Linear-phase oversampling (worth noting this introduces a few dozen samples of delay)
     * While it is possible to turn off oversampling, note that there maybe be noticeable aliasing with more extreme parameters, and at high frequencies
+    * Oversampling off is mainly intended for using Pulsar as a low frequency CV source
+  * Disable BLEP anti-aliasing
+    * Disables the non-oversampling anti-aliasing. This option is intended for using Pulsar as a low frequency CV source
   * Channel count
     * Auto, and 1 through 16 channels, controls how many polyphony channels are used
     * Defaults to **Auto**
